@@ -6,7 +6,7 @@
 <title>抗微生物藥 腎功能調整劑量</title>
 <style>
   :root{
-    --bg:#f4f6f8; --card:#fff; --ink:#1f2933; --muted:#7b8794;
+    --bg:#f4f6f8; --card:#fff; --ink:#1f2933; --muted:#5b6775;
     --line:#e1e7ec; --accent:#2f6f9f; --accent-soft:#e8f2fa;
     --hit:#fff4d6; --hit-line:#e3b341; --warn:#b9531e;
   }
@@ -15,7 +15,7 @@
        background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5}
   header{background:var(--accent);color:#fff;padding:14px 16px 12px}
   header h1{margin:0;font-size:18px;font-weight:600}
-  header .sub{font-size:12px;opacity:.85;margin-top:2px}
+  header .sub{font-size:12px;margin-top:2px}
   .wrap{max-width:880px;margin:0 auto;padding:14px}
 
   /* calculator */
@@ -38,7 +38,7 @@
 
   /* search */
   .search{position:sticky;top:0;z-index:5;padding:10px 0;background:var(--bg)}
-  .search input{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font-size:16px}
+  .search input{width:100%;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;font-size:16px}
 
   /* table */
   .cls{margin-top:16px}
@@ -47,30 +47,30 @@
   .back{display:inline-flex;align-items:center;min-height:44px;margin:0 0 4px;color:var(--muted);text-decoration:none;font-size:13px} .back:hover{text-decoration:underline}
   table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
   th,td{padding:8px 9px;text-align:left;vertical-align:top;font-size:13px;border-bottom:1px solid var(--line)}
-  th{background:#f0f4f7;color:var(--muted);font-weight:600;font-size:11.5px;white-space:nowrap}
+  th{background:#f0f4f7;color:var(--muted);font-weight:600;font-size:12.5px;white-space:nowrap}
   tr:last-child td{border-bottom:none}
   .drug{font-weight:600;font-size:13px}
-  .route{display:inline-block;font-size:10.5px;color:var(--muted);margin-top:2px}
-  .brands{display:inline-block;font-size:10.5px;color:var(--accent);opacity:.75;margin-top:1px}
+  .route{display:inline-block;font-size:12px;color:var(--muted);margin-top:2px}
+  .brands{display:inline-block;font-size:12px;color:var(--accent);margin-top:1px}
   td.band.hit{background:var(--hit);box-shadow:inset 3px 0 0 var(--hit-line)}
-  .cmt{color:var(--muted);font-size:11.5px}
+  .cmt{color:var(--muted);font-size:13px}
   /* 透析欄：HD/CAPD/CRRT 收在同一格分行，避免表格爆寬 */
-  td.dz{font-size:11.5px;line-height:1.45}
+  td.dz{font-size:13px;line-height:1.45}
   .dz-row{display:flex;gap:4px;margin-bottom:1px}
-  .dz-k{flex:0 0 32px;color:var(--accent);font-weight:700;font-size:10px;padding-top:1px}
-  .dz-none{color:var(--muted);opacity:.55}
-  .dz-inline{display:none;margin-top:3px;font-size:11px;line-height:1.4}
+  .dz-k{flex:0 0 38px;color:var(--accent);font-weight:700;font-size:12px;padding-top:1px}
+  .dz-none{color:var(--muted)}
+  .dz-inline{display:none;margin-top:3px;font-size:12.5px;line-height:1.4}
   /* 正常腎功能劑量：讓「q8h」這種只有間隔的欄位有劑量可對照 */
-  .nd{display:block;margin-top:3px;font-size:11.5px;line-height:1.4}
-  .nd b{color:var(--muted);font-weight:600;font-size:10px;margin-right:3px}
+  .nd{display:block;margin-top:3px;font-size:12.5px;line-height:1.4}
+  .nd b{color:var(--muted);font-weight:600;font-size:12px;margin-right:3px}
   /* 院內品項規格：算「要開幾瓶」用 */
-  .uf{display:block;margin-top:2px;font-size:11px;line-height:1.4;color:#4a5b6b}
-  .uf b{color:var(--muted);font-weight:600;font-size:10px;margin-right:3px}
-  .uf .f{color:var(--muted);font-size:10px;margin-right:2px}
+  .uf{display:block;margin-top:2px;font-size:12px;line-height:1.4;color:#4a5b6b}
+  .uf b{color:var(--muted);font-weight:600;font-size:12px;margin-right:3px}
+  .uf .f{color:var(--muted);font-size:12px;margin-right:2px}
   /* ver=0（未經原書核對）的 Sanford 資料灰字＋待核標記；2026-10-30 起全部更新，目前沒有 ver=0 的列 */
   .unver{color:var(--muted)}
   .chip{display:inline-block;margin-left:4px;padding:0 4px;border:1px solid var(--line);
-        border-radius:4px;font-size:9.5px;color:var(--muted);background:#f7f9fb;white-space:nowrap}
+        border-radius:4px;font-size:11px;color:var(--muted);background:#f7f9fb;white-space:nowrap}
   col.c-drug{width:22%} col.c-band{width:17%} col.c-dz{width:17%} col.c-cmt{width:10%}
 
   .legend{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:14px;font-size:12px;color:var(--muted)}
@@ -86,6 +86,27 @@
     /* 手機版塞不下 6 欄：透析欄整欄收起，改掛在藥名底下（資訊不流失、表格不溢出） */
     th.h-dz,td.dz,col.c-dz{display:none}
     .dz-inline{display:block}
+    /* 劑量本體在手機上放大（值班要直接讀） */
+    .dz-inline,.nd,.uf{font-size:13px}
+    /* 藥名欄很窄：HD/CAPD/CRRT 標籤改成行內，文字吃滿整欄寬，長字才不會擠出格子 */
+    .dz-inline .dz-row{display:block}
+    .dz-inline .dz-k{display:inline;margin-right:4px}
+  }
+  /* 窄螢幕（表格仍可能左右捲、表頭無法黏住）：每格劑量上方標出 GFR 段別，捲到哪都看得出是哪一段 */
+  @media(max-width:759px){
+    td.band::before{content:attr(data-b);display:block;font-size:12px;font-weight:600;color:var(--muted)}
+  }
+  /* 寬螢幕：拿掉表格的橫向捲動容器，讓表頭黏在搜尋列下方（搜尋列高 64px） */
+  @media(min-width:760px){
+    .tscroll{overflow:visible}
+    table{overflow:visible}
+    td{overflow-wrap:anywhere}  /* 安全網：極長字串也能斷行，表格不撐破頁面 */
+    thead th{position:sticky;top:63px;z-index:4;box-shadow:inset 0 -1px 0 var(--line)}
+  }
+  /* 桌機：放寬版面，透析欄（內容最長）分到較多寬度 */
+  @media(min-width:1100px){
+    .wrap{max-width:1200px}
+    col.c-drug{width:19%} col.c-band{width:12%} col.c-dz{width:31%} col.c-cmt{width:14%}
   }
 </style>
 </head>
@@ -263,7 +284,7 @@ function render(){
         unitLine(d)+
         (hasDialysis(d)?`<div class="dz-inline">${dialysisCell(d)}</div>`:'')+
         `</td>`+
-        bands.map(b=>`<td class="band ${activeBand===b.key?'hit':''}">${d[b.key]||''}</td>`).join('')+
+        bands.map(b=>`<td class="band ${activeBand===b.key?'hit':''}" data-b="${b.label}">${d[b.key]||''}</td>`).join('')+
         `<td class="dz">${dialysisCell(d)}</td>`+
         `<td class="c-cmt cmt">${d.comment||''}</td>`;
       tb.appendChild(tr);
