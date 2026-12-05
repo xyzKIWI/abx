@@ -79,7 +79,9 @@
   .disc b{color:var(--warn)}
   @media(max-width:560px){
     .calc-grid{grid-template-columns:repeat(2,1fr)}
-    col.c-drug{width:34%} col.c-band{width:auto} col.c-cmt{width:auto}
+    /* 固定欄寬：三段腎功能劑量都留在畫面內，不靠橫向捲動（備註欄已收起） */
+    table{table-layout:fixed} col.c-drug{width:34%} col.c-band{width:22%} col.c-cmt{display:none}
+    td{overflow-wrap:break-word} td.band{padding-inline:6px}
     th.h-cmt,td.c-cmt{display:none}
     /* 手機版塞不下 6 欄：透析欄整欄收起，改掛在藥名底下（資訊不流失、表格不溢出） */
     th.h-dz,td.dz,col.c-dz{display:none}
